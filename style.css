@@ -258,22 +258,30 @@ h1 { margin-bottom: 19px; font-size: clamp(42px, 5.25vw, 66px); font-weight: 780
 .health-art { position: relative; display: grid; width: 92px; height: 92px; flex: 0 0 92px; place-items: center; border-radius: 50%; background: linear-gradient(145deg, #c4ebe2, #8ecfc4); color: #fff; }
 .health-art span { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid rgba(255, 255, 255, .75); border-radius: 14px; background: #73b5ab; font-size: 26px; font-weight: 300; }
 .health-art i { position: absolute; right: 7px; bottom: 9px; width: 21px; height: 21px; border: 4px solid #e1efec; border-radius: 50%; background: #eaa985; }
-.preview-resume { min-height: 205px; padding: 12px 16px; background: linear-gradient(145deg, #17162d, #10172a); }
+.preview-resume { min-height: 250px; padding: 15px 18px; background: radial-gradient(ellipse at 75% 15%, rgba(116, 94, 210, .16), transparent 44%), linear-gradient(145deg, #17162d, #10172a); }
 .resume-toolbar { display: flex; align-items: center; gap: 7px; color: #9da6bf; font-size: 7px; }
 .resume-dot { width: 8px; height: 8px; border-radius: 3px; background: linear-gradient(140deg, #ba8bff, #638bff); }
 .resume-tab { color: #e1d9ff; font-weight: 700; }
 .resume-save { margin-left: auto; color: #7ad0aa; font-size: 6px; }
-.resume-canvas { display: flex; justify-content: center; gap: 18px; padding-top: 12px; }
-.resume-sheet { display: grid; width: 104px; min-height: 140px; align-content: start; gap: 5px; padding: 14px 12px; background: #e6e7ed; box-shadow: 0 5px 20px rgba(0, 0, 0, .25); }
+.resume-canvas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .86fr); align-items: center; gap: 16px; max-width: 470px; padding-top: 15px; margin-inline: auto; }
+.resume-tools { display: grid; align-content: start; gap: 7px; color: #d5daeb; font-size: 7px; }
+.resume-tools-label { color: #bda7ff; font-size: 6px; font-weight: 750; letter-spacing: .12em; }
+.resume-tools > b { color: #f0edff; font-size: 13px; line-height: 1.25; }
+.resume-tools > p { max-width: 190px; margin: 0 0 2px; color: #929cb8; font-size: 7px; line-height: 1.5; }
+.resume-step { display: flex; align-items: center; gap: 6px; padding: 5px 6px; border: 1px solid rgba(182, 191, 224, .13); border-radius: 5px; color: #b8c0d7; }
+.resume-step > i { display: grid; width: 13px; height: 13px; place-items: center; border-radius: 4px; background: rgba(182, 157, 255, .13); color: #c5aeff; font-size: 6px; font-style: normal; }
+.resume-step > b { margin-left: auto; color: #80d5ae; font-size: 7px; }
+.resume-step-current { border-color: rgba(182, 157, 255, .35); background: rgba(158, 128, 255, .08); }
+.resume-step-current > b { color: #c5aeff; }
+.resume-ai-tip { display: grid; gap: 2px; margin-top: 2px; color: #c1a1ff; font-size: 7px; }
+.resume-ai-tip small { color: #929cb8; font-size: 6px; }
+.resume-sheet { display: grid; min-height: 177px; align-content: start; gap: 4px; padding: 12px 11px; background: #e6e7ed; box-shadow: 0 5px 20px rgba(0, 0, 0, .25); }
+.resume-person-name { color: #323c59; font-size: 9px; line-height: 1.2; }
+.resume-person-role { margin: -2px 0 3px; color: #8c75c2; font-size: 6px; }
+.resume-section-heading { margin-top: 3px; color: #686f81; font-size: 5px; font-weight: 800; letter-spacing: .12em; }
 .resume-line { display: block; width: 100%; height: 3px; border-radius: 2px; background: #b5bbc9; }
-.resume-name { width: 62%; height: 7px; background: #323c59; }
-.resume-role { width: 46%; margin-bottom: 3px; background: #8c75c2; }
 .resume-line.resume-short { width: 69%; }
 .resume-line.resume-medium { width: 84%; }
-.resume-sheet > i { width: 25px; height: 2px; margin-top: 5px; background: #b28aff; }
-.resume-tools { display: grid; width: 94px; align-content: start; gap: 9px; padding-top: 12px; color: #d5daeb; font-size: 7px; }
-.resume-tools > span { width: 100%; height: 13px; border: 1px solid rgba(182, 191, 224, .16); border-radius: 4px; }
-.resume-tools > i { color: #c1a1ff; font-size: 6px; font-style: normal; }
 .preview-movie { min-height: 205px; padding: 12px 15px; background: #11121d; color: #eeeef4; }
 .movie-nav { display: flex; align-items: center; justify-content: space-between; color: #8e91a4; font-size: 6px; }
 .movie-logo { color: #fbfbfd; font-size: 9px; font-weight: 900; letter-spacing: .1em; }

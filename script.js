@@ -101,7 +101,7 @@ document.querySelector(".resume-download")?.addEventListener("click", () => {
     "TaskFlow — Desktop task manager | Python, CustomTkinter, SQLite",
     "College Attendance Management System | Python Flask, MySQL, HTML, CSS",
     "Healthcare Appointment Booking System | HTML, CSS, JavaScript, PHP, MySQL",
-    "ResumeAI — AI resume builder | Web application",
+    "ResumeAI — Smart resume builder | HTML, CSS, JavaScript, AI-assisted resume writing",
     "Movie Website | HTML, CSS, JavaScript",
     "",
     "Contact details and project links can be added when available."
